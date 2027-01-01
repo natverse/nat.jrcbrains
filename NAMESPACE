@@ -6,8 +6,10 @@ export(register_saalfeldlab_registrations)
 import(nat.flybrains)
 importFrom(curl,curl_download)
 importFrom(nat,reglist)
-importFrom(nat.templatebrains,add_reglist)
-importFrom(nat.templatebrains,mirror_brain)
-importFrom(nat.templatebrains,regtemplate)
-importFrom(nat.templatebrains,xform_brain)
+importFrom(nat.templatebrains,
+  add_reglist,
+  mirror_brain,
+  regtemplate,
+  xform_brain
+)
 importFrom(rappdirs,user_data_dir)
