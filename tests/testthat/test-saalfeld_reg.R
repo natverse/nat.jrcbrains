@@ -25,7 +25,7 @@ test_that("Check if h5 registration files can be downloaded", {
 
   skip("Skip it")
   skip_on_cran()
-  skip_on_travis()
+  skip_on_ci()
   skip_if_offline()
 
 
@@ -43,7 +43,7 @@ test_that("Check if h5 registration files can be downloaded", {
 
 test_that("Check if high resolution h5 registrations can be used", {
   skip_on_cran()
-  skip_on_travis()
+  skip_on_ci()
   status <- register_saalfeldlab_registrations()
   regnames <- basename(names(status))
 
@@ -103,7 +103,7 @@ message("Reg folder is: ", getOption('nat.jrcbrains.regfolder'))
 test_that("Check if nii registration files can be downloaded", {
   skip('Not now ...')
   skip_on_cran()
-  skip_on_travis()
+  skip_on_ci()
   skip_if_offline()
 
   path = getOption('nat.jrcbrains.regfolder')

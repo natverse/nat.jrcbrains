@@ -8,6 +8,7 @@ download_saalfeldlab_registrations(
   fileformat = c(".h5", ".nii"),
   activate = TRUE,
   download_urls = NULL,
+  filenames = NULL,
   multi = FALSE
 )
 }
@@ -21,6 +22,11 @@ immediately for use by \code{\link{xform_brain}} and friends (default
 
 \item{download_urls}{Named character vector specifying the URLs to download.
 When missing downloads a default set of registrations.}
+
+\item{filenames}{Character vector of filenames to download (e.g.
+\code{"JRCFIB2022M_JRC2018M.h5"}). When provided, only these files are
+downloaded from the built-in list. Ignored when \code{download_urls} is
+specified.}
 
 \item{multi}{Whether to use a faster parallel file download that will also
 resume interrupted downloads. This is still experimental and therefore off
